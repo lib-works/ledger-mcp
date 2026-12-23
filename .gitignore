@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 秘密情報・ローカル設定
+.env
+.env.*
+*.local.json
+.mcp.json
+
+# Office の一時ファイル・バックアップ
+~$*
+*.bak
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
+# 実データの台帳を誤ってコミットしないよう、samples/ 以外の xlsx/csv は無視
+*.xlsx
+*.csv
+!samples/*.xlsx
+!samples/*.csv
+
+# 公開前チェックリスト(個人のパスや検索語が入るので手元だけに置く)
+PUBLISH_CHECKLIST.md
